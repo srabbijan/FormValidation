@@ -63,9 +63,9 @@ kotlin {
         )
         pom {
             name.set("formvalidation")
-            description.set("A simple and customizable Map library for Kotlin Multiplatform (KMP) projects, supporting marker rendering, camera movement, and cross-platform compatibility.")
+            description.set("A simple and customizable Form Validation library for Kotlin Multiplatform (KMP) projects.")
             inceptionYear.set("2026")
-            url.set("https://github.com/srabbijan/formvalidation")
+            url.set("https://github.com/srabbijan/FormValidation")
 
             licenses {
                 license {
@@ -85,7 +85,7 @@ kotlin {
 
             // Specify SCM information
             scm {
-                url.set("https://github.com/srabbijan/formvalidation")
+                url.set("https://github.com/srabbijan/FormValidation")
             }
         }
 

@@ -4,7 +4,6 @@ import bd.srabbijan.formvalidation.validation.ValidationRule
 import bd.srabbijan.formvalidation.validation.ValidationResult
 import bd.srabbijan.formvalidation.validation.ValidationError
 import kotlinx.datetime.LocalDate
-import kotlinx.datetime.Clock
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.todayIn
 
@@ -16,7 +15,7 @@ class FutureRule(
     private val field: String? = null
 ) : ValidationRule<LocalDate> {
     override fun validate(value: LocalDate): ValidationResult {
-        val today = Clock.System.todayIn(TimeZone.currentSystemDefault())
+        val today = kotlin.time.Clock.System.todayIn(TimeZone.currentSystemDefault())
         return if (value <= today) {
             ValidationResult.Invalid(
                 ValidationError(
@@ -39,7 +38,7 @@ class PastRule(
     private val field: String? = null
 ) : ValidationRule<LocalDate> {
     override fun validate(value: LocalDate): ValidationResult {
-        val today = Clock.System.todayIn(TimeZone.currentSystemDefault())
+        val today = kotlin.time.Clock.System.todayIn(TimeZone.currentSystemDefault())
         return if (value >= today) {
             ValidationResult.Invalid(
                 ValidationError(
